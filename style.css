@@ -1,0 +1,82 @@
+body {
+    text-align: center;
+    background-image: url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: sans-serif;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: rgba(0, 0, 0, 0.85);
+    padding: 35px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #ff7a00;
+    object-fit: cover;
+}
+
+.product-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+h1 {
+    color: #ff7a00;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+input {
+    border: 0;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 25px;
+    outline: none;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+input[type="email"] {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+input[type="submit"] {
+    background-color: #ff7a00;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #e06c00;
+}
